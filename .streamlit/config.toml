@@ -1,0 +1,18 @@
+# .streamlit/config.toml
+[theme]
+# Tells Streamlit to optimize widget contrast for a dark environment
+base="dark"
+
+# Your custom berry/maroon accent color for buttons and active UI indicators
+primaryColor="#bd2f59"
+
+# Your custom near-black body background color
+backgroundColor="#0f1011"
+
+# Changed from grey (#71797E) to a dark charcoal to look clean behind inputs/sidebars
+secondaryBackgroundColor="#1c1e21"
+
+# CHANGED: Bright off-white text color for perfect readability
+textColor="#fafafa"
+
+font="sans serif"
