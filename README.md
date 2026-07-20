@@ -13,9 +13,10 @@ ________________________________________
 🛠️ Tech Stack
 •	Python
 •	LangChain
-•	Flask
-•	GPT
-•	Pinecone
+•	HuggingFace
+•	GROQ API
+•	LLMs
 •	Docker
 •	Machine Learning
 •	CI/CD
+
